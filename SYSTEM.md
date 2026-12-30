@@ -87,7 +87,7 @@ Dotfiles/
 │   ├── terminal/           # Windows Terminal settings.json
 │   ├── komorebi/           # tiling WM + whkd keybinds
 │   ├── yasb/               # status bar
-│   ├── windhawk/           # taskbar/start/explorer mods
+│   ├── windhawk/           # mod settings (*.json) and mod source (mods/)
 │   ├── rainmeter/          # skin package
 │   ├── wsl/                # wsl.conf + .wslconfig
 │   └── scripts/            # system-cleanup.ps1
@@ -593,8 +593,9 @@ Copy these manually on the Windows side:
 
 After changing WSL config: `wsl --shutdown` in PowerShell.
 
-Windhawk mods are stored per-mod in `windows/windhawk/*.json`; paste them into
-the Windhawk UI (or import if supported).
+Windhawk mod settings are stored per-mod in `windows/windhawk/*.json`; paste them
+into the Windhawk UI (or import if supported). Mod source is in
+`windows/windhawk/mods/`; the README has the install steps.
 
 ---
 

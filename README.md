@@ -93,14 +93,49 @@ side.
 | `windows/terminal/settings.json` | Windows Terminal `settings.json` |
 | `windows/komorebi/` | `%USERPROFILE%\.config\komorebi` |
 | `windows/yasb/` | `%USERPROFILE%\.config\yasb` |
-| `windows/windhawk/` | paste into the Windhawk UI |
+| `windows/windhawk/*.json` | paste into the Windhawk UI |
+| `windows/windhawk/mods/` | see [Windhawk mods](#windhawk-mods) |
 | `windows/rainmeter/` | import the `.rmskin` |
 | `windows/wsl/` | `wsl.conf` inside WSL, `wsl.config` as `%USERPROFILE%\.wslconfig` |
 
 > [!NOTE]
-> Windhawk mods are stored per mod in `windows/windhawk/*.json`. Paste them into
+> Windhawk mod settings are stored per mod in `windows/windhawk/*.json`. Paste them into
 > the mod's advanced settings and hit save. Full target paths are in
 > [`SYSTEM.md` §10](SYSTEM.md#10-windows--shared-files).
+
+### Windhawk mods
+
+These aren't in the Windhawk store in this form, so the source lives in
+`windows/windhawk/mods/`:
+
+| Mod | What it does |
+| :-- | :-- |
+| `taskbar-microphone` | microphone button in the taskbar: click to mute, right-click for volume and device, global shortcuts |
+| `taskbar-system-stats` | CPU, GPU, RAM and network in the taskbar, right-click for its settings window |
+| `window-geometry-memory` | reopens every app where it was. Changed copy of [Where I Left It](https://windhawk.net/mods/window-geometry-memory) by [Metanoid18](https://github.com/Metanoid18) (MIT), on for all apps by default |
+| `key-remap-alt-drag` | remaps key combos, such as Alt+Q to Alt+F4 |
+| `unused/system-stats-window` | stats in a small floating window, replaced by `taskbar-system-stats` |
+
+To install one:
+
+1. Install [Windhawk](https://windhawk.net/) and open it.
+2. Click **Create a New Mod**. An editor opens with a sample mod.
+3. Replace all of the sample with the contents of the `.wh.cpp` file.
+4. Click **Compile Mod**, then **Exit Editing Mode**.
+5. Open the mod's **Settings** tab to change its options.
+
+To update one, open the installed mod, choose **Edit**, replace the code and
+compile again. Its settings are kept.
+
+The rest come from the store. Search for the name in Windhawk under **Explore**
+and click **Install**:
+
+| Area | Mods |
+| :-- | :-- |
+| Taskbar | [Windows 11 Taskbar Styler](https://windhawk.net/mods/windows-11-taskbar-styler), [Taskbar auto-hide when maximized](https://windhawk.net/mods/taskbar-auto-hide-when-maximized), [Taskbar Auto-Hide Instant Show](https://windhawk.net/mods/taskbar-autohide-instant-show), [Taskbar Fluent Media Player](https://windhawk.net/mods/taskbar-fluent-media-player), [Taskbar tray system icon tweaks](https://windhawk.net/mods/taskbar-tray-system-icon-tweaks) |
+| Start and notifications | [Windows 11 Start Menu Styler](https://windhawk.net/mods/windows-11-start-menu-styler), [Windows 11 Notification Center Styler](https://windhawk.net/mods/windows-11-notification-center-styler), [Disable Web Search in Start Menu](https://windhawk.net/mods/disable-web-search-in-start-menu) |
+| Windows and pointer | [AltDrag](https://windhawk.net/mods/alt-drag), [Alt+Tab per monitor](https://windhawk.net/mods/alt-tab-per-monitor), [Window Center & Resize](https://windhawk.net/mods/window-center-resize), [Pointer Afterimage Motion Blur](https://windhawk.net/mods/pointer-afterimage-motion-blur) |
+| Clipboard and Notepad | [Expanded Clipboard](https://windhawk.net/mods/expanded-clipboard), [Win+V Panel Tweaks](https://windhawk.net/mods/winv-panel-tweaks), [Notepad Pro](https://windhawk.net/mods/notepad-pro) |
 
 ---
 
